@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7COM1076-0901-2025 -  Wireless Mobile and Multimedia Networking</title>
+    <style>
+        body { 
+        	font-family: Arial, sans-serif; 
+            text-align: center; 
+            background: #ffffff; 
+            margin-top:100px; 
+        }
+        h1 { 
+        color: #cce6ff; 
+        }
+        .container { 
+          background: white; 
+          padding: 40px; 
+          border-radius: 20px; 
+          display: inline-block; 
+          box-shadow: 0 0 20px rgba(0,0,0,0.9); 
+        }
+        img { 
+          width: 200px; 
+          margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>7COM1076-0901-2025 - Cloud hosted website</h1>
+		    <p>Module - 7COM1076 – Wireless, Mobile and Multimedia Networking </p>
+        <p>Name - Dinesh Chathuranga Hathiringe</p>
+        <p>Student ID - 24134834 </p>        
+    </div>
+</body>
+</html>
